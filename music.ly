@@ -68,10 +68,10 @@ harmony = \chordmode {
       \volta #'() { \codaMark 1 }
       \alternative {
         \volta 1 {
-          g:m7 c:7 | f:7+ g4:m7 c:7 |
+          g2:m7 c:7 | a4:m7 d:7 g:7 c:7 |
         }
         \volta 2 {
-          g2:m7 c:7 | b:m7.5- e:7.9- |
+          g2:m7 c:7 | f:7+ b4:m7.5- e:7 |
         }
       } \break
     }

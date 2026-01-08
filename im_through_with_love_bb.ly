@@ -2,6 +2,10 @@
 
 \include "music.ly"
 
+\header {
+  instrument = "B♭"
+}
+
 \score {
   \transpose bes c'
   \new PianoStaff <<
